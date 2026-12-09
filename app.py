@@ -9,7 +9,7 @@ page_icon="💰",
 layout="wide"
 )
 # Load customer dataset
-df = pd.read_csv("data/customers.csv")
+df = pd.read_csv("customers.csv")
 st.title("💰 Geldium AI Dashboard")
 
 st.subheader("Welcome to Geldium!")
@@ -37,7 +37,7 @@ st.caption("Customer Delinquency Prediction System")
 import os
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-data = pd.read_csv(os.path.join(BASE_DIR, "customers.csv"))
+data = pd.read_csv(os.path.join(BASE_DIR, "data", "customers.csv"))
 model = joblib.load("models/logistic_model.pkl")
 
 # Database connection
