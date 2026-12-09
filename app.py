@@ -9,7 +9,7 @@ page_icon="💰",
 layout="wide"
 )
 # Load customer dataset
-df = pd.read_csv("customers.csv")
+df = pd.read_csv("data/customers.csv")
 st.title("💰 Geldium AI Dashboard")
 
 st.subheader("Welcome to Geldium!")
