@@ -1,0 +1,10 @@
+
+customer_id,monthly_income,outstanding_debt,credit_utilization,previous_missed_payments,payment_history,delinquent
+C001,25000,12000,75,3,60,1
+C002,45000,8000,30,0,95,0
+C003,30000,15000,85,4,50,1
+C004,60000,10000,25,0,98,0
+C005,35000,18000,70,2,65,1
+C006,50000,9000,35,1,90,0
+C007,28000,16000,90,5,40,1
+C008,55000,7000,20,0,99,0
